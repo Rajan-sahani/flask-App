@@ -1,25 +1,29 @@
-Flask is a lightweight and flexible web framework written in Python. It is designed to make getting started quick and easy, with the ability to scale up to complex applications. Flask provides the essential tools to build web applications, APIs, and backend services without unnecessary overhead.
+#  Flask Average Marks Calculator
 
-Flask follows a microframework approach — it does not include built-in features like database abstraction or form validation by default. Instead, it gives developers the freedom to choose their own tools and libraries, making it ideal for both beginners and advanced users who prefer customization.
+This is a simple **Flask web application** that takes marks in three subjects—**Maths**, **Science**, and **Social Science**—from the user, calculates the average, and determines whether the student has **passed** or **failed** based on the result.
 
-✅ Key Features:
-Simple and intuitive API
+---
 
-Built-in development server and debugger
+##  Features
 
-Supports RESTful request handling
+- Home Page (`/`) – Simple Hello World message
+- Welcome Page (`/welcome`) – Welcome message
+- Index Page (`/index`) – Renders an HTML page
+- Calculate Page (`/calculate`) – Accepts form inputs, calculates average marks
+- Result Pages:
+  - `/success/<score>` – Displays pass message with score
+  - `/fail/<score>` – Displays fail message with score
+- Renders result in a new HTML template after calculation
 
-Integrated Jinja2 templating engine
+---
 
-Easy integration with other libraries (e.g., SQLAlchemy, Pandas)
+##  Tech Stack
 
-Extensible via Flask extensions (Flask-Login, Flask-WTF, etc.)
+- **Backend:** Flask (Python)
+- **Frontend:** HTML (Jinja2 templates)
+- **Tools:** VS Code / Any IDE, Python 3.x
 
-💡 Use Cases:
-Web application development
+---
 
-REST API development
 
-Microservices
 
-Prototyping and quick web deployment
